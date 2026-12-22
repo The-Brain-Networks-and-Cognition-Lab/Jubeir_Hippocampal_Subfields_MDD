@@ -1,0 +1,15 @@
+# Python packages used by the scripts (versions given where they are reported in the paper)
+numpy
+pandas
+statsmodels==0.14.6
+patsy
+bctpy==0.6.1
+nibabel
+nilearn
+matplotlib
+pycirclize==1.10.1
+# for Fig. 4b-c: packages the HippoMaps modules import (HippoMaps itself: git clone https://github.com/MICA-MNI/hippomaps)
+scipy
+brainspace
+pygeodesic
+joblib

@@ -1,0 +1,14 @@
+# participant data and everything computed from it stay off GitHub
+data/*
+!data/README.md
+results/
+
+# copy of HippoMaps used for Fig. 4b-c
+hippomaps/
+
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
